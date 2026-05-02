@@ -1,0 +1,10 @@
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\obj\Debug\Gestrocontraseñas.csproj.AssemblyReference.cache
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\obj\Debug\Gestrocontraseñas.Properties.Resources.resources
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\obj\Debug\Gestrocontraseñas.Form1.resources
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\obj\Debug\Gestrocontraseñas.csproj.GenerateResource.cache
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\obj\Debug\Gestrocontraseñas.csproj.CoreCompileInputs.cache
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\bin\Debug\Gestrocontraseñas.exe.config
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\bin\Debug\Gestrocontraseñas.exe
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\bin\Debug\Gestrocontraseñas.pdb
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\obj\Debug\Gestrocontraseñas.exe
+C:\Users\marte\OneDrive\Escritorio\Recuperación Channel P3\Gestrocontraseñas\Gestrocontraseñas\obj\Debug\Gestrocontraseñas.pdb
